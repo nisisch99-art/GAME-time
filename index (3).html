@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0fc">
+  <title>Game Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div><p class="eyebrow">YOUR PERSONAL COLLECTION</p><h1>Game Library<span>.</span></h1><p class="subtitle">All your gaming links, in one place.</p></div>
+      <div class="hero-icon" aria-hidden="true">🎮</div>
+    </header>
+    <section class="section-heading"><div><h2>Your collection</h2><p id="game-count">0 saved websites</p></div><span class="collection-pill">✦ My space</span></section>
+    <section class="add-panel">
+      <h2>＋ Add a gaming website</h2>
+      <form id="add-form">
+        <input id="site-url" type="url" placeholder="Paste a URL, e.g. https://www.xbox.com/play" aria-label="Website URL" required>
+        <div class="form-row">
+          <input id="site-name" type="text" placeholder="Website name (optional)" aria-label="Website name">
+          <label class="upload-button" for="site-icon">＋ Custom icon</label>
+          <input id="site-icon" class="sr-only" type="file" accept="image/*">
+        </div>
+        <p class="hint">Website icons are fetched automatically when available. You can upload your own.</p>
+        <button class="primary add-button" type="submit">Add to my library ↗</button>
+        <p id="form-message" class="form-message" role="status"></p>
+      </form>
+    </section>
+    <section class="tools">
+      <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Search your library..." aria-label="Search"></label>
+      <select id="filter" aria-label="Filter"><option value="all">All links</option><option value="favorites">Favourites</option></select>
+    </section>
+    <section id="game-grid" class="game-grid" aria-live="polite"></section>
+    <section id="empty-state" class="empty-state"><div>🕹️</div><h2>Your library is waiting</h2><p>Add your first gaming website above.</p></section>
+    <footer>Made for your games · Your own little corner of the internet</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
